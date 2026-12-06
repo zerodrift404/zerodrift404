@@ -4,7 +4,9 @@
 
 <br/>
 
-### `$ terraform apply`
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0078D4&center=true&vCenter=true&width=700&lines=Azure+Cloud+%26+DevOps+Engineer;Terraform+%7C+Infrastructure+as+Code;Azure+DevOps+YAML+%7C+CI%2FCD;Automate+%E2%80%A2+Validate+%E2%80%A2+Deploy" alt="Typing animation: Azure Cloud and DevOps Engineer" />
+</p>
 
 <br/>
 
