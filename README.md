@@ -224,16 +224,18 @@ flowchart LR
 ### 📈 Performance Overview
 
 <div align="center">
-  <a href="https://github.com/zerodrift404">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=zerodrift404&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=2F81F7&text_color=C9D1D9" alt="Jagdish's GitHub stats" />
-  </a>
-  <a href="https://github.com/zerodrift404">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zerodrift404&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Most used languages across public repositories" />
-  </a>
-</div>
 
-<div align="center">
-  <sub>Account statistics and language distribution from public GitHub repositories.</sub>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=16&pause=900&color=58A6FF&center=true&vCenter=true&width=650&height=35&lines=LIVE+GITHUB+PERFORMANCE;TRACKING+REPOSITORY+ACTIVITY;LANGUAGE+USAGE+OVERVIEW;CONTINUOUS+PROFILE+INSIGHTS" alt="Animated GitHub performance status" />
+
+<a href="https://github.com/zerodrift404">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=zerodrift404&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=2F81F7&text_color=C9D1D9&cache_seconds=1800" alt="Jagdish's GitHub stats — dynamically generated" />
+</a>
+<a href="https://github.com/zerodrift404">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zerodrift404&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&cache_seconds=1800" alt="Most used languages across public repositories — dynamically generated" />
+</a>
+
+<sub>⚡ Dynamic GitHub cards · Public repository metrics · Auto-refreshed cache</sub>
+
 </div>
 
 ### 🔥 Contribution Streak
