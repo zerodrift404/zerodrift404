@@ -4,9 +4,9 @@
 <img src="assets/profile-header.svg" width="100%" alt="Jagdish Chauhan — Azure DevOps Engineer" />
 
 # Jagdish Chauhan
-### Azure DevOps Engineer · Cloud Infrastructure · Infrastructure as Code
+### Azure DevOps Engineer · Cloud Engineer · Terraform · CI/CD
 
-**10+ Years in IT · 5+ Years in Azure & DevOps**
+**11+ Years IT Experience · 5+ Years Azure & DevOps**
 
 <p>
   <a href="https://www.linkedin.com/in/jagdishchauhan1990"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -37,7 +37,7 @@
 
 ## ☁️ Professional Overview
 
-Azure Cloud and DevOps Engineer with **10+ years of overall IT experience**, including **5+ years focused on Microsoft Azure and DevOps**.
+Azure Cloud and DevOps Engineer with **11+ years of overall IT experience**, including **5+ years focused on Microsoft Azure and DevOps**.
 
 - Provisioning and maintaining Azure infrastructure using **Terraform**.
 - Building reusable Terraform modules and managing state.
