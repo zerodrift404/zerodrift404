@@ -52,16 +52,17 @@ I value clear infrastructure code, repeatable deployments, secure access, and pr
 
 ## 🧰 Engineering Toolkit
 
-| Practice | Technologies and areas |
-|---|---|
-| **Cloud Platform** | Microsoft Azure, Virtual Machines, VNets, Subnets, NSGs, Load Balancer, Storage Accounts, App Service, ACR, Private Endpoints |
-| **Infrastructure as Code** | Terraform, reusable modules, variables, locals, maps, for_each, workspaces, remote state |
-| **CI/CD & Version Control** | Azure DevOps, YAML pipelines, Azure Repos, Git, GitHub Actions |
-| **Containers** | Docker, Kubernetes, Azure Kubernetes Service (AKS) |
-| **Identity & Security** | Microsoft Entra ID, Azure RBAC, Managed Identity, Key Vault |
-| **Monitoring & Operations** | Azure Monitor, Log Analytics, Application Insights, troubleshooting |
-| **DevSecOps Tools** | TFLint, tfsec, Gitleaks, Infracost, SonarQube |
-| **Systems & Configuration** | Linux, Windows Server, YAML, PowerShell |
+| Skill Area | Technologies | Description |
+|---|---|---|
+| **Microsoft Azure** | Virtual Machines, VNets, Subnets, NSGs, Load Balancer, Storage, App Service, ACR, Private Endpoints | Provision, configure, and support Azure cloud infrastructure and networking resources. |
+| **Terraform / IaC** | Reusable modules, variables, locals, maps, for_each, workspaces, remote state | Build reusable infrastructure code, manage Terraform state, and maintain consistent environments. |
+| **Azure DevOps & CI/CD** | YAML pipelines, Azure Repos, build and release workflows | Automate infrastructure and application delivery through pipeline validation and deployment stages. |
+| **Git & GitHub** | Repositories, branching, commits, pull requests, merge-conflict resolution, GitHub Actions | Manage source code, collaborate through version control, and practise CI workflows. |
+| **Containers** | Docker, Kubernetes, Azure Kubernetes Service (AKS) | Work with container images, containers, orchestration fundamentals, and AKS concepts. |
+| **Identity & Security** | Microsoft Entra ID, Azure RBAC, Managed Identity, Key Vault | Apply role-based access, managed identities, and secure secret-management practices. |
+| **Monitoring & Operations** | Azure Monitor, Log Analytics, Application Insights | Monitor Azure resources, review logs, investigate alerts, and troubleshoot operational issues. |
+| **DevSecOps** | TFLint, tfsec, Gitleaks, Infracost, SonarQube | Practise Terraform linting, security scanning, secret detection, and cost estimation. |
+| **Systems & Configuration** | Linux, Windows Server, YAML, PowerShell | Support operating-system administration and configuration tasks across cloud and IT environments. |
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=azure,terraform,git,github,docker,kubernetes,linux,powershell&perline=8" alt="Azure, Terraform, Git, GitHub, Docker, Kubernetes, Linux and PowerShell"/>
