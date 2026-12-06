@@ -84,7 +84,7 @@ flowchart LR
 - Created and maintained Azure DevOps YAML pipelines to automate infrastructure provisioning and deployment workflows.
 
 ### Azure Cloud & Infrastructure Engineer — Steelman
-**December 2021 – May 2024**
+**December 2021 – September 2024**
 
 *Microsoft Azure · Cloud Infrastructure · Terraform · Virtual Machines*
 
