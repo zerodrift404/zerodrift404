@@ -50,14 +50,12 @@ Building and automating cloud infrastructure with **Microsoft Azure**, **Terrafo
 | [Git & GitHub Conflict Lab](https://github.com/zerodrift404/Git_GitHub_Conflict) | Hands-on Git and merge conflict practice |
 | [Docker Lab](https://github.com/zerodrift404/Dokar) | Docker learning and practice repository |
 
-## GitHub Stats
+## GitHub Activity
 
-<div align="center">
+Explore my repositories, code, and contribution history:
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=zerodrift404&show_icons=true&hide_border=true&theme=transparent)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=zerodrift404&layout=compact&hide_border=true&theme=transparent)
-
-</div>
+[![Explore Repositories](https://img.shields.io/badge/Explore-My_Repositories-181717?style=for-the-badge&logo=github)](https://github.com/zerodrift404?tab=repositories)
+[![Contribution Activity](https://img.shields.io/badge/View-Contributions-238636?style=for-the-badge&logo=github)](https://github.com/zerodrift404?tab=overview)
 
 ---
 
