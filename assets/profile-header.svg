@@ -1,24 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#7137b8"/>
-      <stop offset="52%" stop-color="#3458c8"/>
-      <stop offset="100%" stop-color="#087fca"/>
-    </linearGradient>
-    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#b78aff" stop-opacity=".65"/>
-      <stop offset="100%" stop-color="#62d5ff" stop-opacity=".6"/>
-    </linearGradient>
-  </defs>
-  <rect width="1200" height="220" rx="12" fill="url(#bg)"/>
-  <g fill="#fff" opacity=".55">
-    <circle cx="110" cy="52" r="2.4"/><circle cx="210" cy="128" r="1.8"/>
-    <circle cx="1040" cy="40" r="2.2"/><circle cx="940" cy="100" r="1.6"/>
-    <circle cx="780" cy="58" r="1.4"/><circle cx="340" cy="82" r="1.6"/>
-  </g>
-  <text x="600" y="92" text-anchor="middle" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700">Jagdish Chauhan</text>
-  <text x="600" y="137" text-anchor="middle" fill="#fff" font-family="monospace" font-size="25">$ Azure Cloud &amp; DevOps Engineer</text>
-  <text x="600" y="177" text-anchor="middle" fill="#eef4ff" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="2">TERRAFORM · AZURE DEVOPS · CI/CD · CLOUD AUTOMATION</text>
-  <path d="M0 190 C120 165 190 215 320 188 S520 176 640 196 S850 216 980 188 S1110 180 1200 194 L1200 220 L0 220 Z" fill="url(#wave)"/>
-  <path d="M0 204 C150 184 220 220 370 202 S590 192 720 208 S940 220 1060 202 S1150 200 1200 207 L1200 220 L0 220 Z" fill="#fff" opacity=".18"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#25105d"/><stop offset=".52" stop-color="#082c70"/><stop offset="1" stop-color="#006eae"/></linearGradient>
+ <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a855f7"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+ <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10234d"/><stop offset="1" stop-color="#071225"/></linearGradient>
+ <clipPath id="avatar"><circle cx="170" cy="150" r="119"/></clipPath>
+</defs>
+<rect width="1200" height="300" rx="18" fill="#0b1020"/>
+<rect x="8" y="8" width="1184" height="284" rx="16" fill="url(#bg)" stroke="#168fe5" stroke-width="2"/>
+<g opacity=".32" fill="#fff"><circle cx="50" cy="42" r="2"/><circle cx="520" cy="38" r="2"/><circle cx="1110" cy="58" r="2"/><circle cx="1050" cy="245" r="2"/><circle cx="420" cy="260" r="1.5"/></g>
+<!-- Circular DevOps workstation portrait -->
+<circle cx="170" cy="150" r="126" fill="#06142c" stroke="url(#ring)" stroke-width="8"/>
+<g clip-path="url(#avatar)">
+ <rect x="48" y="28" width="244" height="244" fill="#101d3c"/>
+ <rect x="68" y="55" width="100" height="74" rx="5" fill="url(#screen)" stroke="#4c8df6" stroke-width="3"/>
+ <rect x="180" y="44" width="89" height="82" rx="5" fill="url(#screen)" stroke="#22d3ee" stroke-width="3"/>
+ <g fill="#60a5fa" font-family="monospace" font-size="7"><text x="77" y="72">terraform plan</text><text x="77" y="84">+ resource group</text><text x="77" y="96">~ virtual network</text><text x="77" y="108">Plan: 2 to add</text></g>
+ <path d="M193 66h62M193 78h51M193 90h58M193 102h44" stroke="#22d3ee" stroke-width="3" opacity=".8"/>
+ <rect x="80" y="137" width="178" height="100" rx="8" fill="#18294d" stroke="#4c5f91" stroke-width="2"/>
+ <!-- engineer from behind -->
+ <path d="M118 246 Q113 199 135 173 Q151 154 177 164 Q202 174 207 246Z" fill="#111827"/>
+ <path d="M137 177 Q137 143 165 139 Q192 140 196 177 L190 192 L145 192Z" fill="#0b1220"/>
+ <path d="M145 178 Q165 192 190 178 L195 228 L137 228Z" fill="#2563eb"/>
+ <path d="M150 190 L180 190 L176 199 L153 199Z" fill="#60a5fa"/>
+ <path d="M112 232 Q130 210 151 213 L164 236 L145 252 L110 249Z" fill="#0f172a"/>
+ <path d="M190 213 Q214 207 226 229 L222 250 L187 246 L177 231Z" fill="#0f172a"/>
+ <rect x="103" y="237" width="132" height="9" rx="4" fill="#94a3b8"/>
+ <path d="M115 250h112l-12 10H127Z" fill="#64748b"/>
+ <path d="M166 153l10 4 8-4" stroke="#94a3b8" stroke-width="2" fill="none"/>
+ <text x="166" y="267" text-anchor="middle" font-size="9" fill="#dbeafe" font-family="Arial">DEVOPS WORKSTATION</text>
+</g>
+<text x="340" y="102" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="58" font-weight="700">Jagdish Chauhan</text>
+<text x="342" y="153" fill="#dbeafe" font-family="monospace" font-size="27">$ Azure Cloud &amp; DevOps Engineer</text>
+<path d="M342 177H1120" stroke="#38bdf8" stroke-width="2" opacity=".65"/>
+<text x="342" y="215" fill="#e0f2fe" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" letter-spacing="2">TERRAFORM  •  AZURE DEVOPS  •  CI/CD  •  CLOUD AUTOMATION</text>
+<text x="342" y="260" fill="#22d3ee" font-family="monospace" font-size="24" font-weight="700">$ terraform apply <tspan fill="#fff">▌</tspan></text>
+<g transform="translate(1000 45)" opacity=".9"><circle cx="75" cy="65" r="50" fill="none" stroke="#22d3ee" stroke-width="8"/><path d="M45 65h60M75 35v60" stroke="#a78bfa" stroke-width="7" stroke-linecap="round"/><text x="75" y="135" text-anchor="middle" fill="#dbeafe" font-family="Arial" font-size="13" font-weight="bold">CLOUD • AUTOMATE</text></g>
 </svg>
