@@ -1,61 +1,59 @@
 <div align="center">
 
-# Hi, I'm Jagdish Chauhan 👋
+<img src="assets/profile-header.svg" width="100%" alt="Jagdish Chauhan — Azure Cloud and DevOps Engineer" />
 
-### Azure Cloud & DevOps Engineer
+<br/>
 
-Building and automating cloud infrastructure with **Microsoft Azure**, **Terraform**, and **CI/CD**.
+### `$ terraform apply`
 
-[![GitHub followers](https://img.shields.io/github/followers/zerodrift404?style=for-the-badge&logo=github&label=Followers)](https://github.com/zerodrift404)
-[![Profile views](https://komarev.com/ghpvc/?username=zerodrift404&style=for-the-badge&color=blue)](https://github.com/zerodrift404)
+<br/>
+
+<a href="https://www.linkedin.com/in/jagdishchauhan1990">
+  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://github.com/zerodrift404">
+  <img src="https://img.shields.io/badge/GITHUB-171515?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="https://komarev.com/ghpvc/?username=zerodrift404">
+  <img src="https://komarev.com/ghpvc/?username=zerodrift404&style=for-the-badge&color=7B42BC&label=PROFILE+VIEWS" alt="Profile views"/>
+</a>
 
 </div>
 
 ---
 
-## About Me
+## 👨‍💻 About Me
 
-- ☁️ Working with Microsoft Azure cloud infrastructure.
-- 🏗️ Automating infrastructure using Terraform and Infrastructure as Code.
-- 🔄 Building CI/CD workflows with Azure DevOps and GitHub Actions.
-- 🐧 Practising Linux administration and Ansible automation.
-- 🐳 Learning and working with Docker, Kubernetes, and AKS.
-- 🔐 Exploring cloud security, identity, access, and monitoring.
+I'm an Azure Cloud & DevOps Engineer focused on cloud infrastructure, Infrastructure as Code, and CI/CD automation.
 
-## Tech Stack
+- ☁️ Cloud platform: Microsoft Azure
+- 🏗️ Infrastructure as Code: Terraform
+- 🔄 CI/CD: Azure DevOps and GitHub Actions
+- 🐧 Systems & automation: Linux and Ansible
+- 🐳 Containers: Docker and Kubernetes / AKS
+- 🔐 Cloud operations: RBAC, Key Vault, Azure Monitor and Log Analytics
 
-**Cloud & Infrastructure**
+## ⚙️ Tech Stack
 
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure"/>
+  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform"/>
+  <img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white" alt="Azure DevOps"/>
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/>
+  <img src="https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white" alt="Ansible"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
+</p>
 
-**DevOps & Automation**
+## 🚀 Featured Projects
 
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
-
-**Containers & Systems**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-## Featured Projects
-
-| Project | Description |
+| Project | What you'll find |
 |---|---|
 | [Terraform Project](https://github.com/zerodrift404/Terraform_Project) | Terraform resource and infrastructure code |
 | [Git & GitHub Conflict Lab](https://github.com/zerodrift404/Git_GitHub_Conflict) | Hands-on Git and merge conflict practice |
 | [Docker Lab](https://github.com/zerodrift404/Dokar) | Docker learning and practice repository |
-
-## GitHub Activity
-
-Explore my repositories, code, and contribution history:
-
-[![Explore Repositories](https://img.shields.io/badge/Explore-My_Repositories-181717?style=for-the-badge&logo=github)](https://github.com/zerodrift404?tab=repositories)
-[![Contribution Activity](https://img.shields.io/badge/View-Contributions-238636?style=for-the-badge&logo=github)](https://github.com/zerodrift404?tab=overview)
 
 ---
 
