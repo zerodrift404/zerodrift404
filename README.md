@@ -83,6 +83,15 @@ flowchart LR
 - Managed Terraform remote state in Azure Storage Accounts.
 - Created and maintained Azure DevOps YAML pipelines to automate infrastructure provisioning and deployment workflows.
 
+### Azure Cloud & Infrastructure Engineer — Steelman
+**December 2021 – May 2024**
+
+*Microsoft Azure · Cloud Infrastructure · Terraform · Virtual Machines*
+
+- Worked on Microsoft Azure cloud infrastructure and virtual machine environments.
+- Supported provisioning, configuration, and maintenance of Azure infrastructure resources.
+- Worked on cloud infrastructure operations, issue troubleshooting, and environment support.
+
 ### IT Support Engineer — Rebellious Infra Solution
 **September 2017 – November 2021**
 
