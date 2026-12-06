@@ -1,60 +1,176 @@
-<!-- Jagdish Chauhan | GitHub Profile -->
+<!-- Jagdish Chauhan | Animated Azure DevOps Portfolio -->
+
+<div align="center">
+  <img src="assets/profile-header.svg" width="100%" alt="Jagdish Chauhan — Azure DevOps Engineer" />
+
+  <a href="https://readme-typing-svg.demolab.com">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Azure+DevOps+Engineer;Microsoft+Azure+%7C+Terraform;CI%2FCD+%7C+Cloud+Automation;Building+Reliable+Cloud+Infrastructure" alt="Animated role and skills" />
+  </a>
+
+  <h1>Jagdish Chauhan</h1>
+  <h3>Azure DevOps Engineer · Cloud Engineer · Infrastructure Automation</h3>
+
+  <p><b>11+ Years IT Experience</b> &nbsp;|&nbsp; <b>5+ Years Azure & DevOps</b></p>
+
+  <a href="https://www.linkedin.com/in/jagdishchauhan1990"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/zerodrift404"><img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.naukri.com/mnjuser/profile"><img src="https://img.shields.io/badge/Naukri-Profile-2E7D32?style=for-the-badge" alt="Naukri" /></a>
+  <a href="mailto:jagdishchauhan4455@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</div>
+
+---
 
 <div align="center">
 
-<img src="assets/profile-header.svg" width="100%" alt="Jagdish Chauhan — Azure DevOps Engineer" />
+### ⚡ QUICK NAVIGATION
 
-# Jagdish Chauhan
-
-### Azure DevOps Engineer | Microsoft Azure | Terraform | CI/CD
-
-**11+ Years of IT Experience · 5+ Years in Azure & DevOps**
-
-[LinkedIn](https://www.linkedin.com/in/jagdishchauhan1990) · [GitHub](https://github.com/zerodrift404) · [Naukri](https://www.naukri.com/mnjuser/profile)
-
-*Designing, automating, and supporting reliable cloud infrastructure and delivery workflows.*
+[🏠 About](#-about-me) &nbsp; ◆ &nbsp; [🧰 Skills](#-technical-toolkit) &nbsp; ◆ &nbsp; [💼 Experience](#-professional-journey) &nbsp; ◆ &nbsp; [🚀 Projects](#-featured-projects) &nbsp; ◆ &nbsp; [📊 GitHub](#-github-dashboard) &nbsp; ◆ &nbsp; [📫 Contact](#-lets-connect)
 
 </div>
 
 ---
 
-## Professional Summary
+## 👨‍💻 About Me
 
-Azure and DevOps Engineer with **11+ years of overall IT experience**, including **5+ years focused on Microsoft Azure and DevOps practices**. Experienced in provisioning cloud infrastructure with Terraform, developing Azure DevOps YAML pipelines, supporting multi-environment deployments, and troubleshooting infrastructure and delivery issues.
+I'm an Azure and DevOps Engineer with **11+ years of overall IT experience**, including **5+ years focused on Microsoft Azure and DevOps**.
 
-Core areas of work:
+I work on cloud infrastructure provisioning, Infrastructure as Code, CI/CD automation, and operational support. My focus is on building repeatable deployments, maintainable Terraform code, and reliable cloud environments.
 
-- Azure infrastructure provisioning, configuration, and operational support.
-- Terraform modules, variables, locals, maps, iteration, and state management.
-- Azure DevOps YAML pipelines and CI/CD workflow implementation.
-- Git-based version control and collaborative development workflows.
-- Azure identity, access control, secrets management, and monitoring.
+<details>
+<summary><b>🔎 What I work on</b> — click to expand</summary>
+
+- Provision and maintain Microsoft Azure infrastructure.
+- Develop reusable Terraform modules and manage Terraform state.
+- Build and maintain Azure DevOps YAML pipelines.
+- Support Development, UAT, and Production environments.
+- Use Git workflows for source control and team collaboration.
+- Apply Azure RBAC, Managed Identity, and Key Vault practices.
+- Monitor resources and troubleshoot infrastructure and pipeline issues.
+
+</details>
 
 ---
 
-## Technical Skills
+## 🧰 Technical Toolkit
 
-| Domain | Technologies | Practical Focus |
+### Cloud & Infrastructure
+
+| Skill | Technologies | Practical focus |
 |---|---|---|
-| **Cloud Platform** | Microsoft Azure, Virtual Machines, VNets, Subnets, NSGs, Load Balancer, Storage, App Service, ACR, Private Endpoints | Provisioning, configuring, and supporting Azure infrastructure and networking resources. |
-| **Infrastructure as Code** | Terraform, reusable modules, variables, locals, maps, `for_each`, remote state, workspaces | Writing reusable infrastructure code, managing state, and maintaining consistent environments. |
-| **CI/CD & Automation** | Azure DevOps, YAML pipelines, Azure Repos, GitHub Actions | Automating validation, build, and deployment workflows for infrastructure and applications. |
-| **Version Control** | Git, GitHub, branching, pull requests, merge-conflict resolution | Managing source code and collaborating through structured version-control workflows. |
-| **Containers & Orchestration** | Docker, Kubernetes, Azure Kubernetes Service (AKS) | Working with container images, containers, orchestration fundamentals, and AKS concepts. |
-| **Identity & Security** | Microsoft Entra ID, Azure RBAC, Managed Identity, Key Vault | Applying role-based access, managed identities, and secure secret-management practices. |
-| **Monitoring & Operations** | Azure Monitor, Log Analytics, Application Insights | Reviewing logs, monitoring resources, investigating alerts, and troubleshooting operational issues. |
-| **DevSecOps** | TFLint, tfsec, Gitleaks, Infracost, SonarQube | Practising infrastructure linting, security scanning, secret detection, and cost estimation. |
-| **Operating Systems & Configuration** | Linux, Windows Server, YAML, PowerShell | Supporting operating-system administration and configuration across IT and cloud environments. |
+| **Cloud Platform** | Microsoft Azure, VMs, VNets, Subnets, NSGs, Load Balancer, Storage, App Service, ACR, Private Endpoints | Provisioning, configuring, and supporting Azure infrastructure and networking. |
+| **Infrastructure as Code** | Terraform, Modules, Variables, Locals, Maps, `for_each`, Remote State, Workspaces | Reusable infrastructure code, state management, and consistent environments. |
+| **CI/CD & Automation** | Azure DevOps, YAML Pipelines, Azure Repos, GitHub Actions | Automating validation, build, and deployment workflows. |
+| **Containers** | Docker, Kubernetes, Azure Kubernetes Service (AKS) | Container images, container workflows, and orchestration fundamentals. |
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=azure,terraform,git,github,docker,kubernetes,linux,powershell&perline=8" alt="Technology stack: Azure, Terraform, Git, GitHub, Docker, Kubernetes, Linux and PowerShell" />
-</p>
+### Security, Operations & Tooling
+
+| Skill | Technologies | Practical focus |
+|---|---|---|
+| **Identity & Security** | Microsoft Entra ID, Azure RBAC, Managed Identity, Key Vault | Role-based access, identity, and secure secret management. |
+| **Monitoring** | Azure Monitor, Log Analytics, Application Insights | Logs, alerts, resource monitoring, and operational troubleshooting. |
+| **DevSecOps** | TFLint, tfsec, Gitleaks, Infracost, SonarQube | IaC linting, security scanning, secret detection, and cost estimation. |
+| **Version Control** | Git, GitHub, Branching, Pull Requests | Source control, collaboration, and merge-conflict resolution. |
+| **OS & Configuration** | Linux, Windows Server, YAML, PowerShell | System administration and configuration support. |
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=azure,terraform,git,github,docker,kubernetes,linux,powershell,python,bash&perline=10" alt="Technology icons" />
+</div>
+
+<details>
+<summary><b>📚 Skill focus and learning areas</b></summary>
+
+- **Terraform:** modules, expressions, state operations, import, drift, and recovery scenarios.
+- **Azure:** networking, compute, storage, identity, and monitoring.
+- **CI/CD:** YAML pipelines, validation stages, artifacts, and deployment workflows.
+- **Containers:** Docker fundamentals and Kubernetes / AKS concepts.
+- **DevSecOps:** linting, security scanning, secret detection, and cost checks.
+
+</details>
 
 ---
 
-## Infrastructure Delivery Workflow
+## 💼 Professional Journey
 
-A typical infrastructure delivery workflow, from source control through deployment and operations:
+<details open>
+<summary><b>01 · DevOps Engineer — Talentpull and Infrastructure Pvt Ltd</b> | August 2026 – Present</summary>
+
+**Environment:** Microsoft Azure · Terraform · Azure DevOps · CI/CD
+
+- Provision Azure infrastructure for application and business environments using Terraform.
+- Develop reusable Terraform modules using variables, locals, maps, and resource iteration.
+- Build and maintain Azure DevOps YAML pipelines for infrastructure and application delivery.
+- Support deployments across Development, UAT, and Production environments.
+- Use Git and Azure Repos for source control and team collaboration.
+- Work with Azure RBAC, Key Vault, Azure Monitor, and Log Analytics.
+- Troubleshoot Terraform execution, pipeline failures, and infrastructure issues.
+
+</details>
+
+<details>
+<summary><b>02 · Cloud Engineer — Rajeshwari Infotel Pvt Ltd</b> | October 2024 – June 2026</summary>
+
+**Environment:** Microsoft Azure · Terraform · Remote State · YAML Pipelines
+
+- Provisioned and managed Azure resources using Terraform and environment-specific configurations.
+- Worked with Terraform remote state using Azure Storage.
+- Created and maintained Azure DevOps YAML pipelines for infrastructure provisioning and deployment workflows.
+
+</details>
+
+<details>
+<summary><b>03 · Azure Cloud & Infrastructure Engineer — Steelman</b> | December 2021 – September 2024</summary>
+
+**Environment:** Microsoft Azure · Cloud Infrastructure · Virtual Machines · Terraform
+
+- Supported Azure cloud infrastructure and virtual machine environments.
+- Worked on provisioning, configuration, and maintenance of Azure infrastructure resources.
+- Handled infrastructure operations, issue troubleshooting, and environment support.
+
+</details>
+
+<details>
+<summary><b>04 · IT Support Engineer — Rebellious Infra Solution</b> | September 2017 – November 2021</summary>
+
+**Environment:** Windows Administration · IT Infrastructure · Hardware & Network Support
+
+- Managed IT infrastructure operations and end-user technical support.
+- Installed, configured, and maintained Windows operating systems, desktops, and laptops.
+- Troubleshot hardware, software, network connectivity, and printer issues.
+- Managed user access, system maintenance, and incident resolution.
+
+</details>
+
+<details>
+<summary><b>05 · Desktop Support Engineer — CTM India Limited</b> | September 2015 – August 2017</summary>
+
+**Environment:** L1/L2 Support · Active Directory · Ticket Management
+
+- Provided L1/L2 support for desktops, laptops, printers, and Windows systems.
+- Managed Active Directory accounts and access permissions.
+- Supported email, Remote Desktop, and network connectivity.
+- Resolved service requests and performed preventive maintenance.
+
+</details>
+
+---
+
+## 🚀 Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/zerodrift404/Terraform_Project"><img src="https://img.shields.io/badge/Terraform_Project-Infrastructure_as_Code-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform Project" /></a>
+
+</div>
+
+| Project | What it demonstrates | Stack |
+|---|---|---|
+| [**Terraform Project**](https://github.com/zerodrift404/Terraform_Project) | Hands-on Infrastructure as Code exercises and Azure resource provisioning. | Terraform · Azure · IaC |
+| [**Git & GitHub Conflict Lab**](https://github.com/zerodrift404/Git_GitHub_Conflict) | Branching, collaboration, and merge-conflict resolution exercises. | Git · GitHub |
+| [**Docker Lab**](https://github.com/zerodrift404/Dokar) | Practical work with Docker images, containers, and core container workflows. | Docker · Containers |
+| **NextOps Industrial — Telemetry Query Service** | Industrial telemetry application with a FastAPI backend, React frontend, and PostgreSQL data layer. | Python · FastAPI · React · PostgreSQL · Azure |
+
+<details>
+<summary><b>🏗️ Infrastructure delivery flow</b> — expand</summary>
 
 ```mermaid
 flowchart LR
@@ -65,103 +181,43 @@ flowchart LR
     E --> F[Monitor & Troubleshoot]
 ```
 
-**Delivery principles:** reusable code · peer-reviewed changes · deployment validation · secure access · operational visibility
+**Delivery principles:** reusable code · reviewed changes · validation · secure access · operational visibility
+
+</details>
 
 ---
 
-## Professional Experience
+## 📊 GitHub Dashboard
 
-### DevOps Engineer | Talentpull and Infrastructure Pvt Ltd
-**August 2026 – Present**
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=zerodrift404&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zerodrift404&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+</div>
 
-*Microsoft Azure · Terraform · Azure DevOps · CI/CD*
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=zerodrift404&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" width="75%" />
+</div>
 
-- Provision Azure infrastructure for application and business environments using Terraform.
-- Develop reusable Terraform modules using variables, locals, maps, and resource iteration.
-- Build and maintain Azure DevOps YAML pipelines for infrastructure and application delivery.
-- Support deployments across Development, UAT, and Production environments.
-- Use Git and Azure Repos for source control and team collaboration.
-- Work with Azure RBAC, Key Vault, Azure Monitor, and Log Analytics.
-- Troubleshoot Terraform execution, pipeline failures, and infrastructure issues.
-
-### Cloud Engineer | Rajeshwari Infotel Pvt Ltd
-**October 2024 – June 2026**
-
-*Microsoft Azure · Terraform · Remote State · YAML Pipelines*
-
-- Provisioned and managed Azure resources using Terraform and environment-specific configurations.
-- Worked with Terraform remote state using Azure Storage.
-- Created and maintained Azure DevOps YAML pipelines for infrastructure provisioning and deployment workflows.
-
-### Azure Cloud & Infrastructure Engineer | Steelman
-**December 2021 – September 2024**
-
-*Microsoft Azure · Cloud Infrastructure · Virtual Machines · Terraform*
-
-- Supported Azure cloud infrastructure and virtual machine environments.
-- Worked on provisioning, configuration, and maintenance of Azure infrastructure resources.
-- Handled infrastructure operations, issue troubleshooting, and environment support.
-
-### IT Support Engineer | Rebellious Infra Solution
-**September 2017 – November 2021**
-
-*Windows Administration · IT Infrastructure · Hardware & Network Support*
-
-- Managed IT infrastructure operations and end-user technical support.
-- Installed, configured, and maintained Windows operating systems, desktops, and laptops.
-- Troubleshot hardware, software, network connectivity, and printer issues.
-- Managed user access, system maintenance, and incident resolution.
-
-### Desktop Support Engineer | CTM India Limited
-**September 2015 – August 2017**
-
-*L1/L2 Support · Active Directory · Ticket Management*
-
-- Provided L1/L2 support for desktops, laptops, printers, and Windows systems.
-- Managed Active Directory accounts and access permissions.
-- Supported email, Remote Desktop, and network connectivity.
-- Resolved service requests and performed preventive maintenance.
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=zerodrift404&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" width="100%" />
+</div>
 
 ---
 
-## Selected Projects & Labs
-
-| Project | Overview | Technologies |
-|---|---|---|
-| [**Terraform Project**](https://github.com/zerodrift404/Terraform_Project) | Hands-on Infrastructure as Code exercises and Azure resource provisioning. | Terraform · Azure · IaC |
-| [**Git & GitHub Conflict Lab**](https://github.com/zerodrift404/Git_GitHub_Conflict) | Practical exercises covering branching, collaboration, and merge-conflict resolution. | Git · GitHub |
-| [**Docker Lab**](https://github.com/zerodrift404/Dokar) | Practical work with Docker images, containers, and core container workflows. | Docker · Containers |
-| **NextOps Industrial — Telemetry Query Service** | Industrial telemetry application with a FastAPI backend, React frontend, and PostgreSQL data layer. | Python · FastAPI · React · PostgreSQL · Azure |
-
----
-
-## Current Technical Development
-
-- **Terraform:** module design, state operations, imports, drift detection, and recovery scenarios.
-- **Azure:** networking, identity, compute, storage, and monitoring.
-- **CI/CD:** Azure DevOps YAML, validation stages, artifacts, and deployment workflows.
-- **Containers:** Docker fundamentals and Kubernetes / AKS concepts.
-- **DevSecOps:** infrastructure linting, security scanning, secret detection, and cost checks.
-
----
-
-## Education
+## 🎓 Education
 
 **Bachelor's Degree — Electronics and Communication Engineering (ECE)**  
 Punjab Technical University (PTU) · 2010–2014
 
 ---
 
-## Connect
-
-- **LinkedIn:** [linkedin.com/in/jagdishchauhan1990](https://www.linkedin.com/in/jagdishchauhan1990)
-- **GitHub:** [github.com/zerodrift404](https://github.com/zerodrift404)
-- **Naukri:** [My Naukri Profile](https://www.naukri.com/mnjuser/profile)
-- **Email:** [jagdishchauhan4455@gmail.com](mailto:jagdishchauhan4455@gmail.com)
-
----
+## 📫 Let's Connect
 
 <div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jagdish_Chauhan-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/jagdishchauhan1990)
+[![GitHub](https://img.shields.io/badge/GitHub-zerodrift404-181717?style=for-the-badge&logo=github)](https://github.com/zerodrift404)
+[![Email](https://img.shields.io/badge/Email-jagdishchauhan4455%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jagdishchauhan4455@gmail.com)
 
 **MICROSOFT AZURE · TERRAFORM · CI/CD AUTOMATION · CLOUD OPERATIONS**
 
