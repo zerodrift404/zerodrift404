@@ -231,8 +231,9 @@ Punjab Technical University (PTU) · 2010–2014
 
 ## 🤝 Connect
 
+- **Gmail:** [jagdishchauhan4455@gmail.com](mailto:jagdishchauhan4455@gmail.com)
 - **LinkedIn:** [linkedin.com/in/jagdishchauhan1990](https://www.linkedin.com/in/jagdishchauhan1990)
-- **Email:** [jagdishchauhan4455@gmail.com](mailto:jagdishchauhan4455@gmail.com)
+- **Naukri:** Profile link to be added
 - **GitHub:** [github.com/zerodrift404](https://github.com/zerodrift404)
 
 ---
